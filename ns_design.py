@@ -1,5 +1,5 @@
 """
-NS 압력 적분상수 설계 — 단일 파일판 (README.md와 짝)
+NS 압력 적분상수 설계 — 단일 파일판 (문서: NS_ATG_맥락, NS_수치선형대수_관점)
 
   python ns_design.py            전체 실행 (약 1분 40초)
   python ns_design.py --quick    7절 임계 Re 탐색·8절 제외 (약 15초)
